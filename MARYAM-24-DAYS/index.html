@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maryam · 24 Days of Little Universes</title>
+<style>
+html,body{margin:0;background:#000;color:#f4f1ea;font-family:Georgia,serif;min-height:100%}
+main{max-width:34rem;margin:0 auto;padding:12vh 24px 8vh;text-align:center}
+h1{font-weight:400;font-size:clamp(2rem,8vw,3.2rem);margin:0 0 .5rem}
+p{color:#a9a6a0;line-height:1.6}
+ul{list-style:none;padding:0;margin:2rem 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:10px}
+li a,li span{display:block;padding:14px 0;border:1px solid #fff3;border-radius:12px;color:#f4f1ea;text-decoration:none}
+li span{color:#555;border-color:#fff1}
+li a:hover,li a:focus-visible{background:#ffffff1f;outline:none;border-color:#fff}
+</style></head><body><main>
+<h1>24 Days of Little Universes</h1>
+<p>A small gift for Maryam, one new world each day from December 8.</p>
+<ul id="g"></ul>
+<script>
+var built=[8],now=new Date(),g=document.getElementById('g');
+for(var d=8;d<=31;d++){
+ var li=document.createElement('li'),open=built.indexOf(d)>-1&&(now>=new Date(2026,11,d)||location.search==='?preview');
+ var e=document.createElement(open?'a':'span');e.textContent=d;
+ if(open)e.href='day-'+String(d).padStart(2,'0')+'/';
+ else e.setAttribute('aria-label','Day '+d+' not open yet');
+ li.appendChild(e);g.appendChild(li)}
+</script>
+</main></body></html>
